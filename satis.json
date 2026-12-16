@@ -8,17 +8,42 @@
         },
         {
             "type": "vcs",
+            "url": "https://github.com/cortex-php/devtools"
+        },
+        {
+            "type": "vcs",
             "url": "https://github.com/cortex-php/integration-jortt"
         },
         {
             "type": "vcs",
             "url": "https://github.com/cortex-php/integrations"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/knowledge-base"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/link-manager"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/newsfeed"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/privacy-mode"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/product-feed-manager"
         }
     ],
     "require-all": true,
     "archive": {
         "directory": "dist",
         "format": "zip",
+        "prefix-url": "http://192.168.188.5:88",
         "skip-dev": false
     }
 }
