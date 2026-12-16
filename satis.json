@@ -1,0 +1,24 @@
+{
+    "name": "cortex-php/satis",
+    "homepage": "https://packages.example.org",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/core"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/integration-jortt"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/cortex-php/integrations"
+        }
+    ],
+    "require-all": true,
+    "archive": {
+        "directory": "dist",
+        "format": "zip",
+        "skip-dev": false
+    }
+}
